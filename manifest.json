@@ -1,0 +1,19 @@
+{
+  "name": "HumaPay — إدارة المصاريف والميزانية",
+  "short_name": "HumaPay",
+  "description": "تطبيق ذكي وسريع لتسجيل المصاريف اليومية، تتبع الميزانية الشهرية، والعمل بدون إنترنت مع دعم الدينار الجزائري.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F4F7FB",
+  "theme_color": "#0B1528",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
